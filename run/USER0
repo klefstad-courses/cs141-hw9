@@ -1,0 +1,12 @@
+.save notes
+line 1 of notes
+line 2 of notes
+line 3 of notes
+.end
+.print notes
+.save list
+first line of list
+second line of list
+.end
+.print list
+.print notes

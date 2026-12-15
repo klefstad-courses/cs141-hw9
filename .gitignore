@@ -1,0 +1,7 @@
+build/
+*.class
+run/PRINTER*
+.DS_Store
+.vscode/
+.idea/
+*.swp
